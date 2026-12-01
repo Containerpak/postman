@@ -4,7 +4,7 @@
   "name": "Postman",
   "description": "Build, test and document APIs.",
   "version": "12.28.1",
-  "image": "ghcr.io/containerpak/postman@sha256:918e740d715d0cb1c602703cf6f100e7d9ffc7f90602fe3ea584807e1dedb0bd",
+  "image": "ghcr.io/containerpak/postman@sha256:902958fc0165909937aa826c38b63c5fd2f8be109a4e2261e19bac6be2f1ef71",
   "runtime_sources": [
     {
       "name": "postman-linux-x64-12.28.1.tar.gz",
